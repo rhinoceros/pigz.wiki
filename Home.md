@@ -1,28 +1,29 @@
 Welcome to the pigz wiki!
 
-*** install on ubuntu 12.04:
-'''
-#zlib-1.2.8:
-
-./configure; make test
-make install prefix=/usr/local/zlib-1.2.8
-
-#pigz-2.3.3
-
-make CFLAGS="-I/usr/local/zlib-1.2.8/include/"
-MAKEFILE relpalce -lz   with    /usr/local/zlib-1.2.8/lib/libz.a
-'''
+# install on ubuntu 12.04:
 
 
+### zlib-1.2.8:
+
+`
+   ./configure; make test
+    make install prefix=/usr/local/zlib-1.2.8
+`
+###pigz-2.3.3
+    EIDIT MAKEFILE relpalce -lz  with    /usr/local/zlib-1.2.8/lib/libz.a
+`
+    make CFLAGS="-I/usr/local/zlib-1.2.8/include/"
+`
 
 
-*** links:
+
+# links:
 [ https://github.com/madler/pigz/issues/15 ]
 
 
-*** to resolve error on ubuntu 12.04:
-
-root@ubuntu1204-manager0276-p-o:~/owangxn/pigz-2.3.3# make test
+# to resolve error on ubuntu 12.04:
+`
+root@xxx:~/xxx/pigz-2.3.3# make test
 cc -O3 -Wall -Wextra   -c -o pigz.o pigz.c
 pigz.c: In function ‘copymeta’:
 pigz.c:3399:5: warning: ignoring return value of ‘chown’, declared with attribute warn_unused_result [-Wunused-result]
@@ -106,3 +107,4 @@ pigz.o: In function `main':
 pigz.c:(.text.startup+0xcb): undefined reference to `deflateEnd'
 collect2: ld returned 1 exit status
 make: *** [pigz] Error 1
+`
